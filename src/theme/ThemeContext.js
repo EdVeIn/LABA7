@@ -1,0 +1,24 @@
+import React, { createContext, useContext, useMemo, useState } from 'react';
+import styles from '../styles.css'
+
+const ThemeContext = createContext(styles.light);
+
+export function ThemeProvider({ children }) {
+  const [theme, setTheme] = useState('dark'); // 'light' | 'dark'
+
+  const toggleTheme = () => {
+    setTheme((t) => (t === 'light' ? 'dark' : 'light'));
+  };
+
+  const value = useMemo(() => ({ theme, toggleTheme }), [theme]);
+
+  return <ThemeContext.Provider value={value}>{children}</ThemeContext.Provider>;
+}
+
+export function useTheme() {
+  const ctx = useContext(ThemeContext);
+  if (!ctx) {
+    throw new Error('useTheme must be used within ThemeProvider');
+  }
+  return ctx;
+}

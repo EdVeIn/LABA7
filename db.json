@@ -1,0 +1,14 @@
+{
+  "feedback": [
+    {
+      "id": "63fe",
+      "message": "12345",
+      "author": "vadim"
+    }
+  ],
+  "profile": {
+    "id": 1,
+    "name": "User",
+    "about": "О себе"
+  }
+}

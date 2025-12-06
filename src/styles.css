@@ -1,0 +1,42 @@
+:root {
+  --bg-light: #f8f9fa;
+  --text-light: #252b31;
+  --mui-palette-primary-light: #1976d2;
+
+  --bg-dark: #363636;
+  --text-dark: #e9ecef;
+  --mui-palette-primary-light: rgb(44, 56, 126);
+}
+
+.app.light {
+  background: var(--bg-light);
+  color: var(--text-light);
+  min-height: 100vh;
+}
+
+.app.dark {
+  background: var(--bg-dark);
+  color: var(--text-dark);
+  min-height: 100vh;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+nav a {
+  text-decoration: none;
+}
+
+nav a.active {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+html,body {
+    margin:0;
+    padding:0;
+}
